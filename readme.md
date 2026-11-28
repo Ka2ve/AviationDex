@@ -41,3 +41,4 @@ Example: Top.gg Voting
 * The owner and team may restrict usage to a user/users as they see fit.
 # Useful Resources 
 * [Status Website](https://status.aviationdex.de)
+* aviationdex1@gmail.com
