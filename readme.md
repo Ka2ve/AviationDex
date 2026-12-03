@@ -16,7 +16,7 @@ Though if both parties were aware of the over/under-pay the trade is in the clea
 Forcing trades like spamming requests or DMs is not allowed and can carry a punishment like a timed blacklist.
 
  **3 • Death Threats**
-You should never ever send death threats to someone over cards or even stuff like "Kys", breaking this will result in a timed blacklist remember we are here to have fun it is NEVER that serious.
+You should never ever send death threats to someone over cards or even stuff like "Kys", breaking this will result in a timed blacklist, remember we are here to have fun it is NEVER that serious.
 
  **4 • Exploitation**
 * Using bugs or finding a way to manipulate the bot's internals to gain an unfair advantage will result in a permanent blacklist.
@@ -40,5 +40,6 @@ Example: Top.gg Voting
 
 * The owner and team may restrict usage to a user/users as they see fit.
 # Useful Resources 
+* [Privacy Policy](https://gist.github.com/Ka2ve/ebc57648dab668f8acd699871d2aad28)
 * [Status Website](https://status.aviationdex.de)
 * aviationdex1@gmail.com
